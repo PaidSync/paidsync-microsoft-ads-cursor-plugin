@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-keyword-research
-description: Microsoft Ads keyword research with PaidSync: Bing keyword ideas with search volume, competition and suggested bids, grouped into ad groups with match types and negative keywords. Use for Bing Ads keyword research, Microsoft Ads keyword ideas or search volume.
+description: "Microsoft Ads keyword research with PaidSync: Bing keyword ideas with search volume, competition and suggested bids, grouped into ad groups with match types and negative keywords. Use for Bing Ads keyword research, Microsoft Ads keyword ideas or search volume."
 compatibility: Needs the PaidSync Microsoft Ads MCP server at https://mcp.paidsync.ai/mcp/microsoft-ads with a Microsoft Ads account connected.
 metadata:
   publisher: PaidSync

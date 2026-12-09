@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-audit
-description: Microsoft Ads audit with PaidSync: a Bing Ads PPC audit of structure, search terms, negative keyword conflicts, editorial disapprovals, UET conversion tracking, budgets, bidding and auction insights, ranked by money at stake. Use for a Microsoft Ads audit or Bing Ads account review.
+description: "Microsoft Ads audit with PaidSync: a Bing Ads PPC audit of structure, search terms, negative keyword conflicts, editorial disapprovals, UET conversion tracking, budgets, bidding and auction insights, ranked by money at stake. Use for a Microsoft Ads audit or Bing Ads account review."
 compatibility: Needs the PaidSync Microsoft Ads MCP server at https://mcp.paidsync.ai/mcp/microsoft-ads with a Microsoft Ads account connected.
 metadata:
   publisher: PaidSync

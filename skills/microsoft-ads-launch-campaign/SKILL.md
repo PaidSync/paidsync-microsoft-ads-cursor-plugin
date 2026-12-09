@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-launch-campaign
-description: Launch a Microsoft Ads campaign with PaidSync: Bing search campaign with budget, bidding, locations, ad groups, keywords and responsive search ads, built paused as a draft the user approves. Use to create, set up or launch a Microsoft Ads or Bing Ads campaign.
+description: "Launch a Microsoft Ads campaign with PaidSync: Bing search campaign with budget, bidding, locations, ad groups, keywords and responsive search ads, built paused as a draft the user approves. Use to create, set up or launch a Microsoft Ads or Bing Ads campaign."
 compatibility: Needs the PaidSync Microsoft Ads MCP server at https://mcp.paidsync.ai/mcp/microsoft-ads with a Microsoft Ads account connected.
 metadata:
   publisher: PaidSync

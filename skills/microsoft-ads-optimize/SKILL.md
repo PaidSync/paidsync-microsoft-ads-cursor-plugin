@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-optimize
-description: Optimize Microsoft Ads with PaidSync: bids, budgets, bid strategies, device and location bid adjustments and budget opportunities for Bing Ads, each change with before and after values. Use to optimize Microsoft Ads ROAS, CPA, bidding or budgets.
+description: "Optimize Microsoft Ads with PaidSync: bids, budgets, bid strategies, device and location bid adjustments and budget opportunities for Bing Ads, each change with before and after values. Use to optimize Microsoft Ads ROAS, CPA, bidding or budgets."
 compatibility: Needs the PaidSync Microsoft Ads MCP server at https://mcp.paidsync.ai/mcp/microsoft-ads with a Microsoft Ads account connected.
 metadata:
   publisher: PaidSync

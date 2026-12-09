@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads
-description: Microsoft Ads campaign management with PaidSync: Microsoft Advertising (Bing Ads) search campaigns, ad groups, keywords, search terms, negative keywords, responsive search ads, budgets, bidding, UET tags and Google Ads import. Use for anything on Microsoft Ads, Bing Ads or Microsoft Advertising.
+description: "Microsoft Ads campaign management with PaidSync: Microsoft Advertising (Bing Ads) search campaigns, ad groups, keywords, search terms, negative keywords, responsive search ads, budgets, bidding, UET tags and Google Ads import. Use for anything on Microsoft Ads, Bing Ads or Microsoft Advertising."
 compatibility: Needs the PaidSync Microsoft Ads MCP server at https://mcp.paidsync.ai/mcp/microsoft-ads with a Microsoft Ads account connected.
 metadata:
   publisher: PaidSync

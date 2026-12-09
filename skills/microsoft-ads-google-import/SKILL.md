@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-google-import
-description: Import Google Ads campaigns into Microsoft Ads with PaidSync: start a Google Ads import, track import jobs and results, and fix what did not carry over, so Bing search mirrors the Google Ads account. Use for Google Ads import, copying campaigns to Bing or Microsoft Ads setup from Google Ads.
+description: "Import Google Ads campaigns into Microsoft Ads with PaidSync: start a Google Ads import, track import jobs and results, and fix what did not carry over, so Bing search mirrors the Google Ads account. Use for Google Ads import, copying campaigns to Bing or Microsoft Ads setup from Google Ads."
 compatibility: Needs the PaidSync Microsoft Ads MCP server at https://mcp.paidsync.ai/mcp/microsoft-ads with a Microsoft Ads account connected.
 metadata:
   publisher: PaidSync

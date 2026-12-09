@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-ad-copy
-description: Write Microsoft Ads ad copy with PaidSync: Bing responsive search ads headlines and descriptions inside the 30 and 90 character limits and ad extensions, based on the ads that already perform. Use for Microsoft Ads ad copy, Bing ad headlines or new responsive search ads.
+description: "Write Microsoft Ads ad copy with PaidSync: Bing responsive search ads headlines and descriptions inside the 30 and 90 character limits and ad extensions, based on the ads that already perform. Use for Microsoft Ads ad copy, Bing ad headlines or new responsive search ads."
 compatibility: Needs the PaidSync Microsoft Ads MCP server at https://mcp.paidsync.ai/mcp/microsoft-ads with a Microsoft Ads account connected.
 metadata:
   publisher: PaidSync

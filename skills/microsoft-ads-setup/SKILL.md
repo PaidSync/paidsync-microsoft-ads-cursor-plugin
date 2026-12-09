@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-setup
-description: Connect Microsoft Ads to Cursor with PaidSync: sign in to the PaidSync Microsoft Ads MCP server, link Microsoft Advertising (Bing Ads) accounts through Microsoft's OAuth, pick the account and answer PaidSync plan and support questions. Use for Microsoft Ads or Bing Ads setup or when no account is connected.
+description: "Connect Microsoft Ads to Cursor with PaidSync: sign in to the PaidSync Microsoft Ads MCP server, link Microsoft Advertising (Bing Ads) accounts through Microsoft's OAuth, pick the account and answer PaidSync plan and support questions. Use for Microsoft Ads or Bing Ads setup or when no account is connected."
 compatibility: Needs the PaidSync Microsoft Ads MCP server at https://mcp.paidsync.ai/mcp/microsoft-ads with a Microsoft Ads account connected.
 metadata:
   publisher: PaidSync

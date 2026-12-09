@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-search-terms
-description: Microsoft Ads search terms and negative keywords with PaidSync: triage the Bing search query report into block, watch and harvest, add negative keywords, negative keyword lists and exact match keywords after the user's yes. Use for Bing search terms, Microsoft Ads negative keywords or wasted spend.
+description: "Microsoft Ads search terms and negative keywords with PaidSync: triage the Bing search query report into block, watch and harvest, add negative keywords, negative keyword lists and exact match keywords after the user's yes. Use for Bing search terms, Microsoft Ads negative keywords or wasted spend."
 compatibility: Needs the PaidSync Microsoft Ads MCP server at https://mcp.paidsync.ai/mcp/microsoft-ads with a Microsoft Ads account connected.
 metadata:
   publisher: PaidSync

@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-uet-tracking
-description: Microsoft Ads UET tag and conversion tracking with PaidSync: check UET tags, conversion goals, offline conversions and goal funnel results, and find silent or duplicate conversions. Use for UET tag checks, Microsoft Ads conversion tracking or Bing conversion goals.
+description: "Microsoft Ads UET tag and conversion tracking with PaidSync: check UET tags, conversion goals, offline conversions and goal funnel results, and find silent or duplicate conversions. Use for UET tag checks, Microsoft Ads conversion tracking or Bing conversion goals."
 compatibility: Needs the PaidSync Microsoft Ads MCP server at https://mcp.paidsync.ai/mcp/microsoft-ads with a Microsoft Ads account connected.
 metadata:
   publisher: PaidSync

@@ -1,6 +1,6 @@
 ---
 name: microsoft-ads-reporting
-description: Microsoft Ads reporting with PaidSync: Bing Ads performance by campaign, ad group, keyword, search term, device, geography, age and gender, auction insights, spend, conversions, CPA and ROAS. Use for a Microsoft Ads report or weekly Bing Ads report.
+description: "Microsoft Ads reporting with PaidSync: Bing Ads performance by campaign, ad group, keyword, search term, device, geography, age and gender, auction insights, spend, conversions, CPA and ROAS. Use for a Microsoft Ads report or weekly Bing Ads report."
 compatibility: Needs the PaidSync Microsoft Ads MCP server at https://mcp.paidsync.ai/mcp/microsoft-ads with a Microsoft Ads account connected.
 metadata:
   publisher: PaidSync
