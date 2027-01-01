@@ -1,13 +1,16 @@
 {
   "name": "paidsync-microsoft-ads",
   "displayName": "Microsoft Ads by PaidSync.ai",
-  "version": "1.0.0",
-  "description": "Campaign management, keyword research, search terms, negative keywords, ad copy and bidding for Microsoft Ads (Bing Ads): Google Ads import, UET conversion tracking, PPC audits and ROAS reporting, from Cursor.",
+  "version": "1.1.0",
+  "minClientVersions": {
+    "cursor": "3.13.0"
+  },
+  "description": "Microsoft Ads (Bing Ads) from Cursor and Grok Bot: account audits, search terms and negative keywords, keyword research, Search campaign builds, budgets and bids, Google Ads import checks, UET tag and conversion goals, ad copy and reports. It reads first, and the agent is told to ask before it changes anything.",
   "author": {
     "name": "PaidSync",
     "email": "support@paidsync.ai"
   },
-  "homepage": "https://paidsync.ai",
+  "homepage": "https://paidsync.ai/connect/ads-to-cursor",
   "repository": "https://github.com/PaidSync/paidsync-microsoft-ads-cursor-plugin",
   "license": "MIT",
   "logo": "assets/logo.png",

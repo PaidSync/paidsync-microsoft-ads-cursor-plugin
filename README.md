@@ -1,16 +1,28 @@
-# Microsoft Ads by PaidSync.ai for Cursor
+# Microsoft Ads by PaidSync.ai, for Cursor and Grok Bot
 
-Campaign management, keyword research, search terms, negative keywords, ad copy and bidding for Microsoft Ads (Bing Ads): Google Ads import, UET conversion tracking, PPC audits and ROAS reporting, from Cursor.
+Ask about your Microsoft Ads in plain words and get the answer from your own account. 11 skills tell the agent how to do the job well: what to read, how to judge it, and what to ask before it changes something.
 
-This plugin connects Cursor to your own Microsoft Ads account through PaidSync's hosted Microsoft Ads MCP server, `https://mcp.paidsync.ai/mcp/microsoft-ads`. Every change waits for your approval.
+The plugin connects to your account through PaidSync's hosted Microsoft Ads server, `https://mcp.paidsync.ai/mcp/microsoft-ads`. That server serves Microsoft Ads tools only.
 
-## Install in Cursor
+## Install
 
-1. Open **Customize** in the Cursor sidebar, search for **Microsoft Ads by PaidSync.ai** and click **Install**. Until the listing is live, use the setup without the marketplace below.
-2. Cursor opens PaidSync's sign-in in your browser. Sign in, or create an account (the free plan needs no card), then connect your Microsoft Ads account.
-3. Ask something like "Audit my Microsoft Ads account and rank the problems by money at stake."
+**Cursor**
 
-**Without the marketplace.** Add the server to `.cursor/mcp.json` in your project, or to `~/.cursor/mcp.json` for every project, then open Cursor Settings, MCP, and sign in when Cursor asks:
+1. From the store, once it lists this plugin: open **Customize**, search for **Microsoft Ads by PaidSync.ai** and click **Install**.
+2. From this repository: copy it into `~/.cursor/plugins/local/paidsync-microsoft-ads`, then run **Developer: Reload Window**.
+
+```bash
+git clone https://github.com/PaidSync/paidsync-microsoft-ads-cursor-plugin ~/.cursor/plugins/local/paidsync-microsoft-ads
+```
+
+3. Sign in to PaidSync when Cursor opens the browser, then link your Microsoft Ads on Microsoft's own screen.
+
+**Grok Bot**
+
+1. Open **Connect apps** in the sidebar and search for **Microsoft Ads by PaidSync.ai**, once the store lists it.
+2. Until then, ask your Bot to connect the MCP server `https://mcp.paidsync.ai/mcp/microsoft-ads` and sign in. That gives the tools; the skills come with the plugin.
+
+**Only the connection, in any Cursor project:** add this to `.cursor/mcp.json`.
 
 ```json
 {
@@ -23,65 +35,70 @@ This plugin connects Cursor to your own Microsoft Ads account through PaidSync's
 }
 ```
 
-This gives you the Microsoft Ads tools. The skills, commands, rule and agent below come with the plugin.
+PaidSync has a free plan with 30 tasks a month and no card. More: [pricing](https://paidsync.ai/pricing).
 
 ## Try asking
 
 ```text
-Audit my Microsoft Ads account and rank the problems by money at stake.
-Show Bing search terms that spent money with zero conversions last month.
-Import my Google Ads campaigns into Microsoft Ads.
-Is my UET tag recording conversions?
-Find keyword ideas for my main ad group.
+Audit my Microsoft Ads and rank the problems by money at stake.
+Which Bing searches should I block?
+Did my Google Ads import come over right?
+Is my UET tag recording?
+Which keywords should I add on Bing, and what would they cost?
 ```
 
-## What the plugin adds
+## What is in it
 
-| Component | What ships |
+| Part | What |
 | --- | --- |
-| MCP server | 1: `paidsync-microsoft-ads`, `https://mcp.paidsync.ai/mcp/microsoft-ads` (see `mcp.json`), Microsoft Ads tools only |
+| Connection | `paidsync-microsoft-ads`, one hosted server with Microsoft Ads tools only (`mcp.json`) |
 | Skills | 11, listed below |
 | Commands | 3: `/microsoft-ads-audit`, `/microsoft-ads-report`, `/microsoft-ads-connect` |
 | Agent | 1: `paidsync-microsoft-ads-specialist` |
-| Rule | 1: `use-paidsync-microsoft-ads` (pick the account, read before writing, approval for every change) |
+| Rule | 1: `use-paidsync-microsoft-ads` |
 | Hooks, scripts, binaries | None |
 
-**Skills:**
-- `microsoft-ads`: Microsoft Ads campaign management
-- `microsoft-ads-audit`: Microsoft Ads audit
-- `microsoft-ads-search-terms`: Microsoft Ads search terms and negative keywords
-- `microsoft-ads-keyword-research`: Microsoft Ads keyword research
-- `microsoft-ads-ad-copy`: Write Microsoft Ads ad copy
-- `microsoft-ads-launch-campaign`: Launch a Microsoft Ads campaign
-- `microsoft-ads-google-import`: Import Google Ads campaigns into Microsoft Ads
-- `microsoft-ads-optimize`: Optimize Microsoft Ads
-- `microsoft-ads-uet-tracking`: Microsoft Ads UET tag and conversion tracking
-- `microsoft-ads-reporting`: Microsoft Ads reporting
-- `microsoft-ads-setup`: Connect Microsoft Ads to Cursor
+Commands, the agent and the rule are parts for Cursor. The connection and the skills are for both.
 
-## Approval model
+| Skill | For |
+| --- | --- |
+| `microsoft-ads` | The place to start: one question, a first look, the one thing to do first |
+| `microsoft-ads-audit` | Whole account check |
+| `microsoft-ads-search-terms` | Searches to block, partner sites |
+| `microsoft-ads-optimize` | Budgets and bids |
+| `microsoft-ads-keyword-research` | Keywords to add |
+| `microsoft-ads-launch-campaign` | New Search campaign |
+| `microsoft-ads-ad-copy` | New ad text |
+| `microsoft-ads-google-import` | Campaigns copied from Google Ads |
+| `microsoft-ads-uet-tracking` | UET tag and conversion goals |
+| `microsoft-ads-reporting` | Weekly or monthly report |
+| `microsoft-ads-setup` | Sign in, link the account, help |
 
-- Reads come first. Every change to a Microsoft Ads account is drafted, previewed with a dry run where the tool offers one, and applies only after you say yes.
-- Pausing, removing or disabling needs an explicit confirmation for that exact change.
-- Cursor also asks before it runs each tool unless you turn on auto-run.
-- PaidSync changes campaign settings only. It never moves money or processes payments; billing stays between you and Microsoft.
+## What can change your account
 
-## Network and execution surface
+- **Reading comes first.** The skills read, show the numbers and say what they would change.
+- **The agent is told to change something only when you ask, to show the old and the new value, and to wait for your yes.** That is an instruction to the agent, not a lock. The lock is your app's own approval step: Cursor asks before it runs a tool unless you let it run tools by itself, and Grok Bot shows an approval card when an action needs your OK. Keep that on for PaidSync.
+- **Previews.** Most change tools on this server can run first as a preview that changes nothing. Some have none and act on the first call: switching a campaign on or off. The agent is told to say exactly what will change before it calls one of those.
+- **Pausing, removing and disabling** are refused by PaidSync unless the call carries an extra confirmation, which the agent is told to add only after your yes.
+- **New campaigns are created paused unless you ask for them live.**
+- **No payments.** PaidSync changes campaign settings, and budgets and bids change what you spend. It never charges a card or pays anyone. Billing stays between you and Microsoft.
 
-- **One network endpoint**: `https://mcp.paidsync.ai/mcp/microsoft-ads`. No local server, no other host.
-- **OAuth in the browser, no keys.** You sign in to PaidSync, then connect Microsoft Ads on Microsoft's own OAuth screen. No API key or token goes in the plugin, your config or the chat.
-- **Nothing runs on your machine.** Skills, commands, the rule and the agent are plain Markdown.
+## Access and data
 
-Details: [Security](https://paidsync.ai/security) · [Privacy](https://paidsync.ai/privacy) · [Terms](https://paidsync.ai/terms) · [SECURITY.md](SECURITY.md)
+- One address: `https://mcp.paidsync.ai/mcp/microsoft-ads`. No local server and no other host.
+- You sign in in the browser. Microsoft Ads is linked on Microsoft's own screen. No key, token or password goes into the plugin, your settings or the chat.
+- Nothing runs on your machine: skills, commands, the rule and the agent are plain text.
+- Disconnect Microsoft Ads in the PaidSync dashboard at any time.
 
-## Links and support
+[Security](https://paidsync.ai/security) · [Privacy](https://paidsync.ai/privacy) · [Terms](https://paidsync.ai/terms) · [SECURITY.md](SECURITY.md) · [Test path for reviewers](REVIEW.md)
 
-- Product: https://paidsync.ai
-- Documentation: https://paidsync.ai/docs
+## Help
+
+- Guides: https://paidsync.ai/docs
 - Support: support@paidsync.ai
 - All platforms in one plugin: https://github.com/PaidSync/paidsync-skill
 
-PaidSync is an independent product. It is not affiliated with, endorsed by or sponsored by Microsoft. Microsoft Ads is a trademark of its owner, used here only to describe compatibility.
+PaidSync is an independent product, not made, sponsored or endorsed by Microsoft. Microsoft Advertising and Bing are trademarks of Microsoft Corporation. The names are used here only to say what the plugin works with.
 
 ## License
 

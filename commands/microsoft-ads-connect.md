@@ -1,8 +1,8 @@
 ---
 name: microsoft-ads-connect
-description: Connect a Microsoft Ads account to PaidSync and pick the active account.
+description: Connect your Microsoft Ads account and check that numbers arrive.
 ---
 
 # Connect Microsoft Ads
 
-Follow the `microsoft-ads-setup` skill: sign in, connect Microsoft Ads with `connect_platform`, then pick the account.
+Follow the `microsoft-ads-setup` skill from its first step. End with one small report from the account the user chose, so they see that it works.
